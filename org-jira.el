@@ -1868,7 +1868,7 @@ that should be bound to an issue."
      nil                                ; PREDICATE
      t                                  ; REQUIRE-MATCH
      nil                                ; INITIAL-INPUT
-     'initial-input                     ; HIST
+     'org-jira-type-read-history         ; HIST
      (car initial-input))))             ; DEF
 
 (defun org-jira-read-subtask-type ()
